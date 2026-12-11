@@ -41,8 +41,8 @@ Campanha Gaúcha;BR402017000009-1;Campanha_Gaucha;SO;-32.11234;-57.86069;-30.402
 Campanha Gaúcha;BR402017000009-1;Campanha_Gaucha;NE;-28.69266;-53.21881;-30.40250;-55.53975
 Campo das Vertentes;BR402019000013-5;Campo_das_Vertentes;SO;-21.48362;-45.58902;-20.95315;-44.75060
 Campo das Vertentes;BR402019000013-5;Campo_das_Vertentes;NE;-20.42268;-43.91218;-20.95315;-44.75060
-Campos de Cima da Serra;BR412017000006-3;Campos_de_Cima_da_Serra;SO;-29.70525;-52.59828;-28.11520;-50.86050
-Campos de Cima da Serra;BR412017000006-3;Campos_de_Cima_da_Serra;NE;-26.52515;-49.12272;-28.11520;-50.86050
+Campos de Cima da Serra;BR412017000006-3;Campos_de_Cima_da_Serra;SO;-29.67527;-51.81708;-28.41495;-50.48850
+Campos de Cima da Serra;BR412017000006-3;Campos_de_Cima_da_Serra;NE;-27.15463;-49.15992;-28.41495;-50.48850
 Canastra (Café);BR412022000012-6;Canastra_(Cafe);SO;-20.76028;-47.18677;-20.28750;-46.41485
 Canastra (Café);BR412022000012-6;Canastra_(Cafe);NE;-19.81472;-45.64292;-20.28750;-46.41485
 Canastra (Queijos);IG201002;Canastra_(Queijos);SO;-20.73665;-47.18445;-20.23775;-46.43805
@@ -153,8 +153,8 @@ Monte Belo;BR402012000006-3;Monte_Belo;SO;-29.23270;-51.77800;-29.11290;-51.5731
 Monte Belo;BR402012000006-3;Monte_Belo;NE;-28.99310;-51.36820;-29.11290;-51.57310
 Morretes;BR402020000005-1;Morretes;SO;-25.74831;-48.99790;-25.50840;-48.82915
 Morretes;BR402020000005-1;Morretes;NE;-25.26849;-48.66040;-25.50840;-48.82915
-Mossoró;IG201108;Mossoro;SO;-5.79910;-37.85750;-5.28435;-37.11495
-Mossoró;IG201108;Mossoro;NE;-4.76960;-36.37240;-5.28435;-37.11495
+Mossoró;IG201108;Mossoro;SO;-5.94483;-37.85750;-5.35375;-37.11495
+Mossoró;IG201108;Mossoro;NE;-4.76267;-36.37240;-5.35375;-37.11495
 Norte Pioneiro;BR402020000015-9;Norte_Pioneiro;SO;-24.01485;-50.26208;-23.76460;-50.03345
 Norte Pioneiro;BR402020000015-9;Norte_Pioneiro;NE;-23.51435;-49.80482;-23.76460;-50.03345
 Norte Pioneiro do Paraná;IG200903;Norte_Pioneiro_do_Parana;SO;-24.18962;-51.08413;-23.45235;-50.27310
@@ -229,8 +229,8 @@ Região Pedra Cinza Rio de Janeiro;IG201006;Regiao_Pedra_Cinza_Rio_de_Janeiro;SO
 Região Pedra Cinza Rio de Janeiro;IG201006;Regiao_Pedra_Cinza_Rio_de_Janeiro;NE;-20.71564;-41.54587;-21.23885;-41.97735
 Região Pedra Madeira Rio de Janeiro;IG201005;Regiao_Pedra_Madeira_Rio_de_Janeiro;SO;-21.74872;-42.40883;-21.37235;-41.97735
 Região Pedra Madeira Rio de Janeiro;IG201005;Regiao_Pedra_Madeira_Rio_de_Janeiro;NE;-20.99599;-41.54587;-21.37235;-41.97735
-Região Pedra São Thomé;BR412018050005-0;Regiao_Pedra_Sao_Thome;SO;-21.66200;-45.08590;-21.52325;-44.90290
-Região Pedra São Thomé;BR412018050005-0;Regiao_Pedra_Sao_Thome;NE;-21.38450;-44.71990;-21.52325;-44.90290
+Região Pedra São Thomé;BR412018050005-0;Regiao_Pedra_Sao_Thome;SO;-21.87532;-45.08750;-21.62870;-44.90370
+Região Pedra São Thomé;BR412018050005-0;Regiao_Pedra_Sao_Thome;NE;-21.38208;-44.71990;-21.62870;-44.90370
 Região São Bento de Urânia;BR402014000004-2;Regiao_Sao_Bento_de_Urania;SO;-20.90535;-41.45875;-20.51100;-40.97425
 Região São Bento de Urânia;BR402014000004-2;Regiao_Sao_Bento_de_Urania;NE;-20.11665;-40.48976;-20.51100;-40.97425
 Região da Própolis Verde de Minas Gerais;BR412013000005-4;Regiao_da_Propolis_Verde_de_Minas_Gerais;SO;-22.71099;-47.67133;-20.27895;-44.58445
