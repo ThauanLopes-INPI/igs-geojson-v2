@@ -1,8 +1,8 @@
 {
   "type": "FeatureCollection",
   "nome_ig": "Mossoró",
-  "municipios_lista": "acu;afonso bezerra;alto do rodrigues;areia branca;barauna;carnaubais;grossos;ipanguacu;mossoro;porto do mangue;serra do mel;tibau;upanema",
-  "correcoes": "acu=2400208",
+  "municipios_lista": "afonso bezerra;alto do rodrigues;areia branca;assu;barauna;carnaubais;grossos;ipanguacu;mossoro;porto do mangue;serra do mel;tibau;upanema",
+  "correcoes": "",
   "municipios_nao_encontrados": [],
   "features": [
     {
@@ -1723,7 +1723,7 @@
       },
       "properties": {
         "codarea": "2400208",
-        "nome_municipio": "Açu",
+        "nome_municipio": "Assú",
         "codigo_ibge": 2400208
       }
     },
