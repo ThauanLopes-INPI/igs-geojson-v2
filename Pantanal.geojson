@@ -1,8 +1,8 @@
 {
   "type": "FeatureCollection",
   "nome_ig": "Pantanal",
-  "municipios_lista": "aquidauana;barao de melgaco;bodoquena;caceres;corumba;coxim;itiquira;ladario;lambari d'oeste;miranda;nossa senhora do livramento;pocone;porto murtinho;rio verde de mato grosso;santo antonio do leverger;sonora",
-  "correcoes": "santo antonio do leverger=5107800",
+  "municipios_lista": "aquidauana;barao de melgaco;bodoquena;caceres;corumba;coxim;itiquira;ladario;lambari d'oeste;miranda;nossa senhora do livramento;pocone;porto murtinho;rio verde de mato grosso;santo antonio de leverger;sonora",
+  "correcoes": "",
   "municipios_nao_encontrados": [],
   "features": [
     {
@@ -55227,7 +55227,7 @@
       },
       "properties": {
         "codarea": "5107800",
-        "nome_municipio": "Santo Antônio do Leverger",
+        "nome_municipio": "Santo Antônio de Leverger",
         "codigo_ibge": 5107800
       }
     },
